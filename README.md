@@ -4,8 +4,12 @@
 
 
 <p align="center">
-  👋 Hi! I am Thomas. Passionate about teaching.
-  
+  👋 Hi! I am Thomas. Passionate about 
+  <ul>
+  <li>do it together</li>
+  <li>give a damn</li>
+  <li>don't fear</li>
+  </ul>
 </p>
 
 
@@ -14,9 +18,6 @@
 
 ###
 
-##  SNAKE!
-
-<img src="https://raw.githubusercontent.com/Thomas-Brodkorb/Thomas-Brodkorb/output/snake.svg" alt="Snake animation" style="margin-bottom: 48px;" />
 
 ###
 
