@@ -3,7 +3,7 @@
 </p>
 
 
-<p align="center">
+<p align="left">
   👋 Hi! I am Thomas. Passionate about 
   <ul>
   <li>do it together</li>
